@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi! I'm Julieta 👋
 
-<!--
-**julietalaurasalazar/JulietaLauraSalazar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Leer en español](README.es.md)
 
-Here are some ideas to get you started:
+**Junior software developer · Backend and API QA**
+Higher Technical Diploma in Software Development (Instituto Leopoldo Marechal, 2026). I'm looking for my first job as a backend developer or QA engineer, with the goal of growing into a software architect role.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 What I work with
+
+- **Languages:** TypeScript, JavaScript, Java, PHP, Python, SQL
+- **Frontend:** React, Next.js, React Native (Expo), Tailwind CSS
+- **Backend:** Hono, Symfony (MVC, layered architecture, SOLID)
+- **Testing and quality:** Bruno, pytest, Vitest, Jenkins, Jira
+- **Tools and deployment:** Git, GitHub, Vercel, Cloudflare, Supabase, Neon
+
+## 🚀 Featured projects
+
+### [LALIsta](https://github.com/RemesarDev/lalista-frontend) · team project
+Price comparison app for nearby supermarkets in Argentina, built on SEPA open data.
+**Stack:** Next.js, Hono, PostgreSQL (Supabase), Better Auth, Vercel.
+**My contribution:** price comparison, country geoblocking (Argentina-only access) using Hono middleware and a Vercel firewall rule, and the QA role: a Bruno API test collection covering authentication, input validation and cross-account authorization (BOLA/IDOR).
+
+### [Fibonacci](https://github.com/HernandezDev/fibonacci) · team project
+Booking platform for private tutoring classes, with administrator, teacher and student roles.
+**Stack:** React Router, TypeScript, Hono, Cloudflare Workers, PostgreSQL (Neon) with Drizzle, Better Auth, Panda CSS, Vitest.
+**My contribution:** role-based side navigation menu, reusable components, calendar grid, weekly student schedule, booking checkout and unit tests.
+
+### WhatsApp message scheduler
+Chrome extension in vanilla JavaScript to schedule WhatsApp messages for a specific date and time.
+
+## 🌱 What I'm working on
+
+- A custom CRM for sales management, with its own API and a database I'm modeling myself.
+- Going deeper into Node.js, PostgreSQL and Docker.
+
+## 📫 Contact
+
+[LinkedIn](YOUR-LINK) · [Email](mailto:YOUR-EMAIL)
