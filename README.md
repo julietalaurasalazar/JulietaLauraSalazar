@@ -20,10 +20,10 @@ Price comparison app for nearby supermarkets in Argentina, built on SEPA open da
 **Stack:** Next.js, Hono, PostgreSQL (Supabase), Better Auth, Vercel.
 **My contribution:** price comparison, country geoblocking (Argentina-only access) using Hono middleware and a Vercel firewall rule, and the QA role: a Bruno API test collection covering authentication, input validation and cross-account authorization (BOLA/IDOR).
 
-### [Fibonacci](https://github.com/HernandezDev/fibonacci) · team project
+### [Fibonacci](https://github.com/HernandezDev/instituto-fibonacci) · team project
 Booking platform for private tutoring classes, with administrator, teacher and student roles.
 **Stack:** React Router, TypeScript, Hono, Cloudflare Workers, PostgreSQL (Neon) with Drizzle, Better Auth, Panda CSS, Vitest.
-**My contribution:** role-based side navigation menu, reusable components, calendar grid, weekly student schedule, booking checkout and unit tests.
+**My contribution:** role-based side navigation menu, reusable components, calendar grid, booking checkout and unit tests.
 
 ### WhatsApp message scheduler
 Chrome extension in vanilla JavaScript to schedule WhatsApp messages for a specific date and time.
