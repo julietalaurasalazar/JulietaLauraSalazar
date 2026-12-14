@@ -35,4 +35,4 @@ Chrome extension in vanilla JavaScript to schedule WhatsApp messages for a speci
 
 ## 📫 Contact
 
-[LinkedIn](YOUR-LINK) · [Email](mailto:YOUR-EMAIL)
+[LinkedIn](www.linkedin.com/in/julieta-salazar-0735a3157) · [Email](mailto:julietalaurasalazar@gmail.com)
